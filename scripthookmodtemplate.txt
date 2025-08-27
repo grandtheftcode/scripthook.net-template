@@ -1,0 +1,43 @@
+// Gerekli tüm kütüphaneler
+using GTA;
+using GTA.Math;
+using GTA.Native;
+using GTA.UI;
+using System;
+using System.IO;
+using System.Net;
+using System.Net.Http;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace YouTubeGTA5Mod
+{
+
+
+        public class MainScript : Script
+        {
+
+
+
+            public MainScript()
+            {
+                    this.Tick += OnTick;
+                    this.KeyDown += OnKeyDown;
+
+            }
+
+        public async void OnTick(object sender, EventArgs e)
+        {
+            
+        }
+
+
+        public void OnKeyDown(object sender, KeyEventArgs e)
+        {
+
+        }
+
+   
+    }
+}
